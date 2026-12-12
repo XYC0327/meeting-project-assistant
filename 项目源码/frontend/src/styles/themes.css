@@ -1,0 +1,8 @@
+/* Defaults also keep the workspace readable before preference initialization. */
+:root{color-scheme:light;--app-page:#f4f3eb;--app-surface:#fffef9;--app-sidebar:#eeeee3;--app-text:#233d31;--app-text-strong:#1f362b;--app-muted:#64715f;--app-border:#d9dfd2;--app-accent:#285640;--app-accent-hover:#426a57;--app-accent-active:#224836;--app-surface-soft:#f7f8f3;--app-accent-soft:#eff1eb;--app-accent-border:#b2c2b6;--app-hover:#e9ede7;--app-highlight:#d8e0d8;--app-on-accent:#fff}
+html,body{background:var(--app-page);color:var(--app-text)}
+.el-overlay .el-dialog,.el-overlay .el-drawer,.el-message-box{color:var(--app-text);background:var(--app-surface)}
+.el-button--primary:not(.is-plain):not(.is-text):not(.is-link):not(.is-disabled){--el-button-text-color:var(--app-on-accent);--el-button-hover-text-color:var(--app-on-accent);--el-button-active-text-color:var(--app-on-accent)}
+.el-button--primary.is-plain{--el-button-bg-color:var(--app-accent-soft);--el-button-border-color:var(--app-accent-border);--el-button-text-color:var(--app-accent);--el-button-hover-text-color:var(--app-on-accent)}
+.el-radio-button__original-radio:checked+.el-radio-button__inner{color:var(--app-on-accent)}
+.el-table__fixed-right-patch{background:var(--app-surface)}
